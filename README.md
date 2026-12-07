@@ -1,4 +1,4 @@
-### 👩‍💻 Sobre mim
+
 
 Estudante de TI construindo uma base em programação de alto e baixo nível: de aplicações web com JavaScript, TypeScript e React a firmware em C para microcontroladores, passando por orientação a objetos com C#.
 
